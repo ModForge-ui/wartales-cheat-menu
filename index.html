@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Unofficial community website for the Wartales res.pak Cheat Menu, a browser-based override builder for single-player and consent-based private co-op use.">
+  <meta name="theme-color" content="#0d1013">
+  <title>Wartales Cheat Menu — Community Website</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Wartales Cheat Menu home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 2.7 20 6.2v6.1c0 5.2-3.1 8.5-8 10.4-4.9-1.9-8-5.2-8-10.4V6.2L12 2.7Z" stroke="currentColor" stroke-width="1.6"/>
+            <path d="m7.3 8.4 2.1 7.4 2.6-4.9 2.6 4.9 2.1-7.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span>Wartales Cheat Menu</span>
+      </a>
+
+      <nav class="nav-links" data-nav aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#install">Installation</a>
+        <a href="#release">Release</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Switch theme">
+          <span data-theme-icon aria-hidden="true">☀</span>
+        </button>
+        <button class="menu-button" type="button" data-menu-toggle aria-label="Open navigation" aria-expanded="false">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Community-built res.pak utility</div>
+          <h1>Shape your <span>Wartales</span> run.</h1>
+          <p class="hero-copy">
+            Build a version-matched <strong>resN.pak</strong> override from your own installed game file.
+            Configure progression, exploration, professions, money rewards and quality-of-life options without overwriting the original archive.
+          </p>
+
+          <div class="button-row">
+            <a class="btn btn-primary" href="app/index.html">Launch web builder</a>
+            <a class="btn" href="downloads/Wartales_ResPak_Cheat_Menu_MONEY.zip" download>Download Windows package</a>
+          </div>
+
+          <div class="meta-row" aria-label="Release information">
+            <span><i class="dot" aria-hidden="true"></i> Money Edition v1.1</span>
+            <span>Offline browser tool</span>
+            <span>No injection</span>
+          </div>
+        </div>
+
+        <div class="tool-preview" aria-label="Cheat menu interface preview">
+          <div class="window-bar">
+            <span>Wartales res.pak Cheat Menu</span>
+            <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          </div>
+          <div class="preview-panel">
+            <div class="preview-title">
+              <strong>Build profile</strong>
+              <span class="badge">res1.pak</span>
+            </div>
+            <div class="cheat-list">
+              <div class="cheat-row">
+                <div><strong>Quick Krowns</strong><small>5× mission and loot boost</small></div>
+                <span class="switch" aria-hidden="true"></span>
+              </div>
+              <div class="cheat-row">
+                <div><strong>Fast professions</strong><small>Reduced XP requirements</small></div>
+                <span class="switch" aria-hidden="true"></span>
+              </div>
+              <div class="cheat-row">
+                <div><strong>Huge saddlebags</strong><small>Carry-capacity bonus</small></div>
+                <span class="switch" aria-hidden="true"></span>
+              </div>
+              <div class="cheat-row">
+                <div><strong>Guaranteed negotiation</strong><small>Maximum contract chance</small></div>
+                <span class="switch" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="build-strip"><span>Ready to build</span><span>→</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Key figures">
+      <div class="container metrics">
+        <div class="metric"><strong>19</strong><span>configurable options</span></div>
+        <div class="metric"><strong>2×–10×</strong><span>Quick Krowns modes</span></div>
+        <div class="metric"><strong>0</strong><span>game files overwritten</span></div>
+        <div class="metric"><strong>1 click</strong><span>to uninstall the override</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Features</div>
+          <h2>Useful cheats, built around a reversible workflow.</h2>
+          <p class="section-intro">
+            The builder reads your current <code>res.pak</code>, patches supported definitions and exports a separate numbered override.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 18 18 5M8 5h10v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Faster progression</h3>
+            <p>Accelerate profession XP, reduce aptitude costs, simplify activities and extend selected progression limits.</p>
+          </article>
+
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.8"/><path d="M9 9.5c0-1 1.1-1.8 2.7-1.8 1.7 0 2.8.7 2.8 1.8 0 2.7-5.5 1.2-5.5 4 0 1.1 1.2 1.9 3 1.9 1.7 0 3-.8 3-2M12 6v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Quick Krowns</h3>
+            <p>Choose a 2×, 5× or 10× money profile for detected contract rewards, valuable loot and supported laundering values.</p>
+          </article>
+
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 17h16M7 17l1.6-7h6.8L17 17M10 10V7h4v3" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Exploration boosts</h3>
+            <p>Increase map movement, sprint duration and carrying capacity while shortening supported restock and resource timers.</p>
+          </article>
+
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M7 12.5 10.2 16 17.5 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3>Activity assistance</h3>
+            <p>Make lockpicking, fishing, forging, cooking, ambushes and selected puzzles substantially more forgiving.</p>
+          </article>
+
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 4.5 6.3v5.9c0 4.7 2.8 7.7 7.5 9.5 4.7-1.8 7.5-4.8 7.5-9.5V6.3L12 3Z" stroke="currentColor" stroke-width="1.7"/><path d="M9 12.2 11.1 14 15.4 9.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Original remains intact</h3>
+            <p>The builder exports a new <code>resN.pak</code>. Your base <code>res.pak</code> is used as input and is not overwritten.</p>
+          </article>
+
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 7h14M7 7l.7 12h8.6L17 7M9.5 7V4.8h5V7M9.5 11v4.5M14.5 11v4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Simple removal</h3>
+            <p>Close the game and delete the generated numbered override to return to the original resource configuration.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="install">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Installation</div>
+          <h2>From download to game folder in four steps.</h2>
+        </div>
+
+        <div class="workflow">
+          <article class="step">
+            <h3>Close Wartales</h3>
+            <p>Do not install or replace an override while the game is running.</p>
+          </article>
+          <article class="step">
+            <h3>Open the builder</h3>
+            <p>Launch it directly from this website or extract the Windows package and run its BAT launcher.</p>
+          </article>
+          <article class="step">
+            <h3>Select your res.pak</h3>
+            <p>Choose the main archive from the same installation directory as the Wartales executable.</p>
+          </article>
+          <article class="step">
+            <h3>Install resN.pak</h3>
+            <p>Move the generated override beside the original archive. Use the next sequential number when other overrides exist.</p>
+          </article>
+        </div>
+
+        <div class="notice">
+          <strong>Recommended:</strong> keep a backup save and use the tool only in single-player or a private cooperative session where every participant agrees.
+          Game updates may change resource definitions, so rebuild the override from the newly installed <code>res.pak</code> after an update.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="release">
+      <div class="container release">
+        <article class="release-card">
+          <div class="section-kicker">Current release</div>
+          <div class="version">v1.1</div>
+          <span class="badge">Money Edition</span>
+          <p>
+            Includes the embedded JavaScript fix, configurable Quick Krowns profiles and the complete res.pak override builder.
+          </p>
+          <div class="release-actions">
+            <a class="btn btn-primary" href="downloads/Wartales_ResPak_Cheat_Menu_MONEY.zip" download>Download release ZIP</a>
+            <a class="btn" href="app/index.html">Open builder</a>
+            <button class="btn" type="button" data-copy="SteamLibrary\steamapps\common\Wartales">Copy example game path</button>
+          </div>
+        </article>
+
+        <article class="changelog">
+          <div class="section-kicker">Changelog</div>
+          <div class="changelog-list">
+            <div class="change">
+              <time datetime="2026-07-23">Jul 23, 2026</time>
+              <p><strong>Money Edition:</strong> added selectable 2×, 5× and 10× Quick Krowns modes for detected money-related definitions.</p>
+            </div>
+            <div class="change">
+              <time datetime="2026-07-23">Jul 23, 2026</time>
+              <p><strong>Embedded core fix:</strong> removed the dependency that caused the local browser error “WT is not defined.”</p>
+            </div>
+            <div class="change">
+              <time datetime="2026-07-23">Jul 23, 2026</time>
+              <p><strong>Initial res.pak builder:</strong> configurable quality-of-life, progression and activity patches with numbered PAK output.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">FAQ</div>
+          <h2>Before you build an override.</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Is this an official Shiro Games website?</summary>
+            <p>No. This is an unofficial, fan-made community utility and is not affiliated with, endorsed by or supported by Shiro Games.</p>
+          </details>
+          <details>
+            <summary>Does it replace the original res.pak?</summary>
+            <p>No. It reads your installed archive and exports a separate <code>res1.pak</code>, <code>res2.pak</code> or another numbered override.</p>
+          </details>
+          <details>
+            <summary>Why must I rebuild after an update?</summary>
+            <p>Wartales updates can change the resource database. Rebuilding from the current archive reduces version mismatch problems.</p>
+          </details>
+          <details>
+            <summary>Can every option work on every game version?</summary>
+            <p>No guarantee is possible. The builder reports definitions it cannot detect, and experimental options may stop working when the game data changes.</p>
+          </details>
+          <details>
+            <summary>How do I uninstall it?</summary>
+            <p>Close Wartales and delete only the generated numbered override from the game directory. Do not delete the original <code>res.pak</code>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container cta">
+        <div class="section-kicker">Build locally</div>
+        <h2>Your game archive stays on your computer.</h2>
+        <p>
+          The web builder runs locally in your browser. Select your installed archive, choose a profile and export the numbered override.
+        </p>
+        <div class="button-row">
+          <a class="btn btn-primary" href="app/index.html">Launch cheat menu</a>
+          <a class="btn" href="downloads/Wartales_ResPak_Cheat_Menu_MONEY.zip" download>Get offline package</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Wartales Cheat Menu</strong><br>
+        <span>Unofficial fan-made utility. Wartales and related marks belong to their respective owners.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#install">Install</a>
+        <a href="#faq">FAQ</a>
+        <span>© <span data-year></span></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" data-toast role="status" aria-live="polite">Copied</div>
+  <script src="assets/script.js"></script>
+</body>
+</html>
